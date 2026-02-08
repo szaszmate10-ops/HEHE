@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentin?</title>
+    <style>
+        body {
+            background: #ffe6eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .box {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            max-width: 300px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background: #ff4d6d;
+            color: white;
+        }
+
+        .no {
+            background: #ccc;
+        }
+
+        .heart {
+            font-size: 60px;
+            animation: fire 1s infinite alternate;
+        }
+
+        @keyframes fire {
+            from { color: red; }
+            to { color: orange; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="box" id="content">
+    <h2>Lennél a Valentinom? 💕</h2>
+    <button class="yes" onclick="igen()">Igen</button>
+    <button class="no" onclick="nem()">Nem</button>
+</div>
+
+<script>
+    function nem() {
+        document.getElementById("content").innerHTML =
+            "<h2>De 😏</h2>";
+    }
+
+    function igen() {
+        document.getElementById("content").innerHTML =
+            "<div class='heart'>🔥❤️🔥</div><h2>Szeretlek ❤️</h2>";
+    }
+</script>
+
+</body>
+</html>
